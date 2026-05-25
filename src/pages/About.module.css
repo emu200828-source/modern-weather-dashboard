@@ -1,0 +1,123 @@
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.aboutHeader {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.aboutIcon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.aboutTitle {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.aboutSubtitle {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.sectionCard {
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-glass);
+  margin-bottom: 24px;
+  transition: var(--transition);
+}
+
+.sectionCard:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sectionText {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.sectionText:last-child {
+  margin-bottom: 0;
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tag {
+  padding: 6px 16px;
+  border-radius: 50px;
+  background: rgba(59, 130, 246, 0.15);
+  color: var(--accent-blue);
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.codeBlock {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: var(--radius-sm);
+  padding: 16px 20px;
+  margin: 12px 0;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  color: var(--accent-cyan);
+  overflow-x: auto;
+  border: 1px solid var(--border-glass);
+}
+
+.bulletList {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.bulletList li {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 15px;
+  list-style-type: disc;
+  margin-bottom: 4px;
+}
+
+.bulletList li::marker {
+  color: var(--accent-blue);
+}
+
+@media (max-width: 768px) {
+  .aboutTitle {
+    font-size: 28px;
+  }
+
+  .sectionCard {
+    padding: 24px;
+  }
+
+  .sectionTitle {
+    font-size: 18px;
+  }
+}

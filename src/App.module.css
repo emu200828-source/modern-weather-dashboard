@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainLayout {
+  display: flex;
+  flex: 1;
+}
+
+.content {
+  flex: 1;
+  margin-left: 260px;
+  min-height: calc(100vh - 70px);
+  padding: 24px;
+  transition: var(--transition);
+}
+
+.contentExpanded {
+  margin-left: 0;
+}
+
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    padding: 16px;
+  }
+}
